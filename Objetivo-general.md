@@ -1,4 +1,5 @@
 **Objetivo general**
+
 Desarrollar un sistema tecnológico educativo llamado “Contador de Gotas
 de Agua para Ahorro” dirigido a estudiantes de primaria de la Institución
 Educativa República de Uruguay en Medellín, con el fin de promover el uso
