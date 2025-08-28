@@ -5,5 +5,5 @@ y medidas restrictivas implementadas por EPM, este proyecto combina
 tecnología y educación ambiental para formar ciudadanos responsables
 desde temprana edad. La iniciativa contempla el desarrollo de un sistema
 que contabiliza el consumo de agua en puntos estratégicos de la institución,
-visualiza datos de manera didáctica y gamificar el aprendizaje sobre
+visualiza datos de manera didáctica y gamifica el aprendizaje sobre
 conservación del recurso hídrico.
