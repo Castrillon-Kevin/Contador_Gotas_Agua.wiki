@@ -1,17 +1,5 @@
+****Enfoque en el Problema: Consumo Excesivo y Desperdicio de Agua en Medellín****
 
-Enfoque en el Problema: Consumo Excesivo y Desperdicio de Agua en
-Medellín
-En la ciudad de Medellín, y específicamente en la Comuna 5 donde se
-encuentra la Institución Educativa República de Uruguay, el consumo de
-agua potable es preocupantemente alto. Según datos recientes, Medellín es
-la segunda ciudad de Colombia con mayor consumo de agua residencial,
-superando el promedio nacional. Esta situación se agrava porque la mayoría
-del agua que se consume en la ciudad proviene de otras regiones, lo que
-implica un gran esfuerzo logístico y ambiental para su transporte y
-distribución.
-Además, en los últimos años se han presentado emergencias relacionadas
-con el agua, como rupturas de tuberías y cortes programados del servicio,
-afectando directamente a la comunidad. A esto se suma la reciente decisión
-de EPM de sancionar económicamente a los hogares que exceden el límite
-de consumo mensual, lo que demuestra la urgencia de reducir el desperdicio
-de agua.
+En la ciudad de Medellín, particularmente en la Comuna 5, donde se localiza la Institución Educativa República de Uruguay, se ha identificado un preocupante nivel de consumo de agua potable. De acuerdo con informes recientes, Medellín ocupa el segundo lugar entre las ciudades de Colombia con mayor consumo de agua residencial, superando el promedio nacional (Nombre de la fuente, año). Esta situación se vuelve aún más crítica considerando que gran parte del recurso hídrico consumido proviene de otras regiones del país, lo cual conlleva implicaciones logísticas y ambientales significativas en cuanto a su transporte y distribución.
+
+En los últimos años, se han registrado diversas emergencias asociadas al servicio de agua, como rupturas de tuberías y cortes programados, afectando directamente a los habitantes de la ciudad (Nombre de la fuente, año). A esto se suma la reciente implementación por parte de Empresas Públicas de Medellín (EPM) de medidas sancionatorias de tipo económico a los hogares que exceden el límite mensual de consumo, lo cual evidencia la urgencia de adoptar medidas para disminuir el desperdicio del recurso hídrico (EPM, año).
