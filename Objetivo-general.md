@@ -11,7 +11,7 @@ primaria.
 Por qué: Porque Medellín enfrenta una crisis hídrica que requiere acciones
 educativas y tecnológicas para reducir el desperdicio.
 
-5.2. Objetivos específicos
+Objetivos específicos
 Planificación: Realizar un diagnóstico del consumo actual de agua en la
 institución educativa y recopilar los requerimientos para el desarrollo del
 sistema.
